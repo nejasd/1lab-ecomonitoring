@@ -1,0 +1,53 @@
+.data-table {
+	max-width: 1100px;
+	margin: 0 auto;
+	background: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 6px 20px rgba(17, 24, 39, 0.08);
+	padding: 16px;
+}
+
+.table-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.table-header h3 {
+	margin: 0;
+	font-size: 18px;
+	color: #111827;
+}
+
+.table-header .controls { display:flex; gap:8px; }
+.table-header button,
+.view-toggle button { --btn-bg: #fff; --btn-border: #e5e7eb; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--btn-border); background: var(--btn-bg); cursor: pointer; }
+.table-header button.primary { background: #0ea5e9; color: #fff; border-color: #0ea5e9; }
+
+.data-table table { width: 100%; border-collapse: collapse; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.data-table thead th { text-align: left; padding: 12px 16px; font-weight: 600; font-size: 13px; color: #374151; background: linear-gradient(90deg,#f8fafc,#fff); border-bottom: 1px solid #e6e9ee; }
+.data-table tbody td { padding: 12px 16px; border-bottom: 1px solid #f1f5f9; color: #374151; font-size: 14px; }
+.data-table tbody tr:hover { background: #fbfdff; }
+
+.data-table .loader { padding: 12px; color: #374151; }
+.data-table .error { color: #b91c1c; padding: 8px 0; }
+
+.data-table .actions button { margin-right: 8px; padding: 6px 10px; border-radius: 8px; border: 1px solid #e5e7eb; background: #fff; }
+.data-table .actions button.view { background: #f3f4f6; }
+.data-table .actions button.copy { background: #eef2ff; border-color: #e0e7ff; }
+
+.container { max-width: 1100px; margin: 28px auto; padding: 0 16px; }
+h1 { margin-bottom: 12px; color: #0f172a; }
+
+.view-toggle { display:flex; gap:8px; margin-bottom:12px; }
+.view-toggle button { padding:8px 12px; border:1px solid #e6e9ee; background:#fff; cursor:pointer; border-radius:8px; color:#334155; }
+.view-toggle button.active { background:#0ea5e9; color:#fff; border-color:#0ea5e9; box-shadow: 0 6px 18px rgba(14,165,233,0.12); }
+
+@media (max-width: 800px) {
+	.data-table { padding: 10px; }
+	.data-table thead { display: none; }
+	.data-table tbody tr { display: block; margin-bottom: 12px; border-radius: 10px; background: #fff; box-shadow: 0 2px 8px rgba(2,6,23,0.03); padding: 10px; }
+	.data-table tbody td { display: flex; justify-content: space-between; padding: 6px 8px; border-bottom: none; }
+	.data-table tbody td::before { content: attr(data-label); color:#6b7280; font-weight:600; margin-right:8px; }
+}
