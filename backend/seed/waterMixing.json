@@ -1,0 +1,272 @@
+[
+  {
+    "river": "Dnipro",
+    "Qr": 150.5,
+    "Qd": 0.85,
+    "Cbg": 0.15,
+    "Cd": 12.5,
+    "n": 2.3,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 145.2,
+    "Qd": 0.92,
+    "Cbg": 0.18,
+    "Cd": 15.8,
+    "n": 2.1,
+    "pollutant": "Phosphates"
+  },
+  {
+    "river": "Desna",
+    "Qr": 75.3,
+    "Qd": 0.45,
+    "Cbg": 0.12,
+    "Cd": 8.7,
+    "n": 1.8,
+    "pollutant": "Nitrates"
+  },
+  {
+    "river": "Pivdennyi Bug",
+    "Qr": 50.2,
+    "Qd": 1.2,
+    "Cbg": 0.25,
+    "Cd": 22.3,
+    "n": 3.2,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Siversky Donets",
+    "Qr": 95.8,
+    "Qd": 0.68,
+    "Cbg": 0.09,
+    "Cd": 11.2,
+    "n": 1.9,
+    "pollutant": "Phosphates"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 165.7,
+    "Qd": 1.05,
+    "Cbg": 0.21,
+    "Cd": 18.9,
+    "n": 2.5,
+    "pollutant": "Nitrates"
+  },
+  {
+    "river": "Ingulets",
+    "Qr": 12.5,
+    "Qd": 0.18,
+    "Cbg": 0.35,
+    "Cd": 28.5,
+    "n": 4.1,
+    "pollutant": "Heavy metals"
+  },
+  {
+    "river": "Prypiat",
+    "Qr": 180.3,
+    "Qd": 0.55,
+    "Cbg": 0.08,
+    "Cd": 6.8,
+    "n": 1.6,
+    "pollutant": "Organic matter"
+  },
+  {
+    "river": "Desna",
+    "Qr": 82.1,
+    "Qd": 0.72,
+    "Cbg": 0.14,
+    "Cd": 13.4,
+    "n": 2.2,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Ros",
+    "Qr": 25.6,
+    "Qd": 0.35,
+    "Cbg": 0.28,
+    "Cd": 19.7,
+    "n": 3.5,
+    "pollutant": "Phosphates"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 158.9,
+    "Qd": 0.98,
+    "Cbg": 0.19,
+    "Cd": 16.2,
+    "n": 2.4,
+    "pollutant": "Nitrates"
+  },
+  {
+    "river": "Siverskyi Donets",
+    "Qr": 102.4,
+    "Qd": 0.88,
+    "Cbg": 0.11,
+    "Cd": 14.6,
+    "n": 2.0,
+    "pollutant": "Sulfates"
+  },
+  {
+    "river": "Pivdennyi Bug",
+    "Qr": 55.8,
+    "Qd": 1.45,
+    "Cbg": 0.32,
+    "Cd": 25.1,
+    "n": 3.8,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Psel",
+    "Qr": 38.2,
+    "Qd": 0.42,
+    "Cbg": 0.16,
+    "Cd": 10.3,
+    "n": 2.1,
+    "pollutant": "Organic matter"
+  },
+  {
+    "river": "Vorskla",
+    "Qr": 42.5,
+    "Qd": 0.52,
+    "Cbg": 0.22,
+    "Cd": 17.8,
+    "n": 2.9,
+    "pollutant": "Phosphates"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 172.3,
+    "Qd": 1.12,
+    "Cbg": 0.17,
+    "Cd": 14.5,
+    "n": 2.3,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Sula",
+    "Qr": 28.7,
+    "Qd": 0.38,
+    "Cbg": 0.24,
+    "Cd": 21.2,
+    "n": 3.3,
+    "pollutant": "Nitrates"
+  },
+  {
+    "river": "Teteriv",
+    "Qr": 15.9,
+    "Qd": 0.25,
+    "Cbg": 0.13,
+    "Cd": 9.8,
+    "n": 1.7,
+    "pollutant": "Organic matter"
+  },
+  {
+    "river": "Desna",
+    "Qr": 78.6,
+    "Qd": 0.65,
+    "Cbg": 0.15,
+    "Cd": 11.9,
+    "n": 1.9,
+    "pollutant": "Phosphates"
+  },
+  {
+    "river": "Inhul",
+    "Qr": 8.3,
+    "Qd": 0.15,
+    "Cbg": 0.42,
+    "Cd": 32.5,
+    "n": 4.5,
+    "pollutant": "Heavy metals"
+  },
+  {
+    "river": "Samara",
+    "Qr": 18.4,
+    "Qd": 0.28,
+    "Cbg": 0.29,
+    "Cd": 23.7,
+    "n": 3.6,
+    "pollutant": "Sulfates"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 162.1,
+    "Qd": 1.02,
+    "Cbg": 0.20,
+    "Cd": 17.4,
+    "n": 2.6,
+    "pollutant": "Nitrates"
+  },
+  {
+    "river": "Prypiat",
+    "Qr": 185.7,
+    "Qd": 0.58,
+    "Cbg": 0.07,
+    "Cd": 5.9,
+    "n": 1.5,
+    "pollutant": "Organic matter"
+  },
+  {
+    "river": "Pivdennyi Bug",
+    "Qr": 48.9,
+    "Qd": 1.35,
+    "Cbg": 0.27,
+    "Cd": 20.8,
+    "n": 3.4,
+    "pollutant": "Phosphates"
+  },
+  {
+    "river": "Oril",
+    "Qr": 22.1,
+    "Qd": 0.32,
+    "Cbg": 0.31,
+    "Cd": 26.3,
+    "n": 3.9,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 155.3,
+    "Qd": 0.95,
+    "Cbg": 0.16,
+    "Cd": 13.8,
+    "n": 2.2,
+    "pollutant": "Sulfates"
+  },
+  {
+    "river": "Khorol",
+    "Qr": 12.8,
+    "Qd": 0.22,
+    "Cbg": 0.26,
+    "Cd": 18.5,
+    "n": 3.1,
+    "pollutant": "Nitrates"
+  },
+  {
+    "river": "Siverskyi Donets",
+    "Qr": 98.5,
+    "Qd": 0.75,
+    "Cbg": 0.10,
+    "Cd": 12.7,
+    "n": 1.8,
+    "pollutant": "Ammonium"
+  },
+  {
+    "river": "Desna",
+    "Qr": 85.2,
+    "Qd": 0.68,
+    "Cbg": 0.13,
+    "Cd": 10.5,
+    "n": 2.0,
+    "pollutant": "Organic matter"
+  },
+  {
+    "river": "Dnipro",
+    "Qr": 168.4,
+    "Qd": 1.08,
+    "Cbg": 0.18,
+    "Cd": 15.3,
+    "n": 2.4,
+    "pollutant": "Phosphates"
+  }
+]

@@ -5,9 +5,10 @@
 "type": "module",
   "main": "backend/src/app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
     "start": "node backend/src/app.js",
-    "dev": "nodemon backend/src/app.js"
+    "dev": "nodemon backend/src/app.js",
+    "seed:water-mixing": "node backend/seed/seedWaterMixing.js"
   },
   "keywords": [
     "ecology",
@@ -26,6 +27,7 @@
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
+    "jest": "^29.7.0",
     "nodemon": "^3.0.0"
   }
 }
